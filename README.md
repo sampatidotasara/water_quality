@@ -80,8 +80,3 @@ Contributions are welcome! Please fork the repository and submit a pull request 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-For any questions or feedback, please contact [lokeshnaik7569@gmail.com](mailto:lokeshnaik7569@gmail.com).
-
