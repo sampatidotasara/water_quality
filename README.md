@@ -73,10 +73,6 @@ The dataset used in this project contains various water quality parameters, incl
 
 The project successfully identifies key factors affecting water potability and improves prediction accuracy through optimized model parameters. Visualizations effectively communicate findings and support decision-making in water quality management.
 
-## Contributing
-
-Contributions are welcome! Please fork the repository and submit a pull request for any enhancements or bug fixes.
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
